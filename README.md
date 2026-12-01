@@ -2,9 +2,11 @@
 
 Análise descritiva de sessões em uma loja virtual de vestuário para gestantes
 ---
+
 Projeto acadêmico: MVP de Análise de Dados e Boas Práticas — Pós-graduação em Ciência de Dados & Analytics.
 
 Notebook: [Abrir no Google Colab](https://colab.research.google.com/drive/1Bgw45TfsTQxVOFVHa_aTMsifWtWL26zc?usp=sharing)
+
 ---
 ## Contexto do projeto
 
